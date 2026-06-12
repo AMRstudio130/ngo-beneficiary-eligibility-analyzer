@@ -1,0 +1,4 @@
+Total Records: 5000
+Average Family Income: 393360.62
+Eligible Count: 2750
+Non-Eligible Count: 2250

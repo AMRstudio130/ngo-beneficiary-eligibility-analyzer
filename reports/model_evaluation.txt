@@ -1,0 +1,35 @@
+Model Evaluation Report
+=======================
+
+Algorithm: Decision Tree
+CV Accuracy: 0.9965
+CV Precision: 0.9964
+CV Recall: 0.9973
+CV F1 Score: 0.9968
+Test Accuracy: 0.9970
+Test Precision: 0.9964
+Test Recall: 0.9982
+Test F1 Score: 0.9973
+ROC AUC: 0.9968686868686868
+Confusion Matrix: [[448, 2], [1, 549]]
+
+Algorithm: Random Forest
+CV Accuracy: 0.9962
+CV Precision: 0.9937
+CV Recall: 0.9995
+CV F1 Score: 0.9966
+Test Accuracy: 0.9970
+Test Precision: 0.9964
+Test Recall: 0.9982
+Test F1 Score: 0.9973
+ROC AUC: 0.9998848484848486
+Confusion Matrix: [[448, 2], [1, 549]]
+
+Best Model:
+{'algorithm': 'Decision Tree', 'cv_accuracy': 0.9965, 'cv_precision': 0.9963669391462306, 'cv_recall': 0.9972727272727273, 'cv_f1': 0.9968196274420718, 'test_accuracy': 0.997, 'test_precision': 0.9963702359346642, 'test_recall': 0.9981818181818182, 'test_f1': 0.997275204359673, 'roc_auc': 0.9968686868686868, 'confusion_matrix': [[448, 2], [1, 549]]}
+
+Dataset Stats:
+total_records: 5000
+average_family_income: 393360.623098
+eligible_count: 2750
+not_eligible_count: 2250
